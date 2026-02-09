@@ -18,7 +18,7 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 import { MdLightMode } from "react-icons/md";
 
 const Home = () => {
-  // 🚀 Framework options (industry-level)
+ 
   const frameworkOptions = [
     { value: "html-css", label: "🌐 HTML + CSS" },
     { value: "html-tailwind", label: "🎨 HTML + Tailwind CSS" },
